@@ -15,7 +15,7 @@
 
 # The mise that writes docs/tasks.md here and on CI (.github/workflows/stages.yml pins the same).
 # For THIS repo only: a project that includes tasks.toml needs no particular mise.
-min_version = "2026.10.4"
+min_version = "latest"
 
 [settings]
 experimental = true # task includes from a git repo
@@ -26,7 +26,7 @@ pnpm = "latest"
 "fnox" = "latest" # secrets: the Cloudflare token for the live: tasks — fnox exec -- mise run live:…
 # charter keeps this repo the way it keeps every repo of the owner's: docs site, generated pages,
 # issue forms, labels (charter.toml; mise run repo). Its tasks come from tasks/repo, below.
-"github:joeblew999/charter" = "0.18.0"
+"github:joeblew999/charter" = "latest"
 
 [env]
 TEMPLATE = "cloudflare:blog" # what site:new makes site/ from when it is given no argument: the template site/ here was made from
