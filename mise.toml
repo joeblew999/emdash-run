@@ -21,9 +21,9 @@ min_version = "2026.10.4"
 experimental = true # task includes from a git repo
 
 [tools]
-node = "26"
-pnpm = "12"
-fnox = "1.36.0" # secrets: the Cloudflare token for the live: tasks — fnox exec -- mise run live:…
+node = "latest"
+pnpm = "latest"
+"fnox" = "latest" # secrets: the Cloudflare token for the live: tasks — fnox exec -- mise run live:…
 # charter keeps this repo the way it keeps every repo of the owner's: docs site, generated pages,
 # issue forms, labels (charter.toml; mise run repo). Its tasks come from tasks/repo, below.
 "github:joeblew999/charter" = "0.18.0"
